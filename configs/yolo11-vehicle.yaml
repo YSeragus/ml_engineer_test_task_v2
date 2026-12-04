@@ -1,0 +1,25 @@
+# YOLO11n cut down to < 500 000 parameters, one class "vehicle" (README, Training).
+# vs YOLO11n (2.62 M): no P5/32 stage and head, no C2PSA, top-down P4 block removed,
+# P4 channels 128 -> 96, box head without DFL (reg_max 1, as in YOLO26; also no box size limit).
+# Channels are written as used (no "scales"). Layers 0-4 have the YOLO11n shapes, so COCO weights fit.
+nc: 1
+reg_max: 1
+
+backbone:
+  - [-1, 1, Conv, [16, 3, 2]]            # 0  P1/2
+  - [-1, 1, Conv, [32, 3, 2]]            # 1  P2/4
+  - [-1, 1, C3k2, [64, False, 0.25]]     # 2
+  - [-1, 1, Conv, [64, 3, 2]]            # 3  P3/8
+  - [-1, 1, C3k2, [128, False, 0.25]]    # 4
+  - [-1, 1, Conv, [96, 3, 2]]            # 5  P4/16
+  - [-1, 1, C3k2, [96, True]]            # 6
+  - [-1, 1, SPPF, [96, 5]]               # 7
+
+head:
+  - [-1, 1, nn.Upsample, [None, 2, "nearest"]]
+  - [[-1, 4], 1, Concat, [1]]
+  - [-1, 1, C3k2, [64, False]]           # 10 P3 out
+  - [-1, 1, Conv, [64, 3, 2]]
+  - [[-1, 7], 1, Concat, [1]]
+  - [-1, 1, C3k2, [96, False]]           # 13 P4 out
+  - [[10, 13], 1, Detect, [nc]]

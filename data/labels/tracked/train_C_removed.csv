@@ -1,0 +1,5 @@
+clip,frame_idx,x1,y1,x2,y2,label,source,score_owl,score_yolo,dist_m,band,status,reason
+train_C,72,3174.0,2014.5,3199.7,2110.6,car,yolo,,0.4058,114.6,0-200,orig,short_track
+train_C,128,3200.1,1520.1,3213.4,1552.0,car,yolo,,0.4182,345.1,200-400,orig,short_track
+train_C,264,2270.0,1187.0,2300.0,1215.0,car,owlv2,0.3316,,367.0,200-400,orig,short_track
+train_C,264,2150.1,2138.4,2175.7,2159.8,car,yolo,,0.4963,430.1,>400,orig,short_track

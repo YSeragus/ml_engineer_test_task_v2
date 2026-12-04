@@ -1,0 +1,8 @@
+name,pexels_id,role,note
+train_A,8968356,train,highway interchange from high altitude
+train_B,5382494,train,oblique view along a road to the horizon
+train_C,8457857,train,highway oblique close
+train_D,3405804,train,urban intersection top-down close
+eval,32179597,eval,official eval clip (portrait 2160x3840)
+eval_far,5356780,eval,"added (rule 4): nadir interchange at ~200 m, sits on the band boundary"
+eval_far_oblique,9699768,eval,"added (rule 4): oblique highway, real 100-400 m range gradient"

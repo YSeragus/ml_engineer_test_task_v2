@@ -1,0 +1,43 @@
+  train_A 20/58  2.01 s/frame  boxes so far 2595
+  train_A 40/58  2.00 s/frame  boxes so far 4903
+  train_A 58/58  2.00 s/frame  boxes so far 6777
+train_A: 6777 boxes on 58 frames -> data/labels/raw/owlv2/train_A.csv
+  train_B 20/94  2.64 s/frame  boxes so far 1280
+  train_B 40/94  2.59 s/frame  boxes so far 2412
+  train_B 60/94  2.54 s/frame  boxes so far 3663
+  train_B 80/94  2.55 s/frame  boxes so far 5525
+  train_B 94/94  2.56 s/frame  boxes so far 6436
+train_B: 6436 boxes on 94 frames -> data/labels/raw/owlv2/train_B.csv
+  train_C 20/51  2.59 s/frame  boxes so far 887
+  train_C 40/51  2.65 s/frame  boxes so far 2430
+  train_C 51/51  2.63 s/frame  boxes so far 2895
+train_C: 2895 boxes on 51 frames -> data/labels/raw/owlv2/train_C.csv
+  train_D 20/74  2.51 s/frame  boxes so far 4298
+  train_D 40/74  2.56 s/frame  boxes so far 10926
+  train_D 60/74  2.55 s/frame  boxes so far 18794
+  train_D 74/74  2.54 s/frame  boxes so far 26076
+train_D: 26076 boxes on 74 frames -> data/labels/raw/owlv2/train_D.csv
+  eval 20/153  2.49 s/frame  boxes so far 123
+  eval 40/153  2.48 s/frame  boxes so far 324
+  eval 60/153  2.50 s/frame  boxes so far 475
+  eval 80/153  2.52 s/frame  boxes so far 552
+  eval 100/153  2.54 s/frame  boxes so far 672
+  eval 120/153  2.55 s/frame  boxes so far 803
+  eval 140/153  2.55 s/frame  boxes so far 888
+  eval 153/153  2.55 s/frame  boxes so far 1028
+eval: 1028 boxes on 153 frames -> data/labels/raw/owlv2/eval.csv
+  eval_far 20/191  3.11 s/frame  boxes so far 5685
+  eval_far 40/191  3.05 s/frame  boxes so far 11603
+  eval_far 60/191  2.99 s/frame  boxes so far 17990
+  eval_far 80/191  2.96 s/frame  boxes so far 25136
+  eval_far 100/191  2.95 s/frame  boxes so far 33701
+  eval_far 120/191  2.94 s/frame  boxes so far 43247
+  eval_far 140/191  2.93 s/frame  boxes so far 53909
+  eval_far 160/191  2.93 s/frame  boxes so far 64280
+  eval_far 180/191  2.93 s/frame  boxes so far 74965
+  eval_far 191/191  2.92 s/frame  boxes so far 80939
+eval_far: 80939 boxes on 191 frames -> data/labels/raw/owlv2/eval_far.csv
+  eval_far_oblique 20/57  2.01 s/frame  boxes so far 18114
+  eval_far_oblique 40/57  2.02 s/frame  boxes so far 37717
+  eval_far_oblique 57/57  2.02 s/frame  boxes so far 55621
+eval_far_oblique: 55621 boxes on 57 frames -> data/labels/raw/owlv2/eval_far_oblique.csv

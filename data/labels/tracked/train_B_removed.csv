@@ -1,0 +1,15 @@
+clip,frame_idx,x1,y1,x2,y2,label,source,score_owl,score_yolo,dist_m,band,status,reason
+train_B,0,1817.5,946.0,1833.0,954.5,car,owlv2,0.3075,,710.3,>400,orig,short_track
+train_B,8,69.8,1408.0,265.0,1452.0,truck,owlv2,0.4065,,125.3,0-200,orig,short_track
+train_B,8,1536.3,1297.4,1642.3,1416.3,truck,yolo,,0.3659,205.8,200-400,orig,short_track
+train_B,16,1536.3,1305.4,1636.1,1428.4,truck,yolo,,0.4157,198.9,0-200,orig,short_track
+train_B,112,1548.7,956.0,1615.4,974.8,truck,owlv2,0.3111,,366.8,200-400,orig,short_track
+train_B,208,1249.8,1465.1,1484.2,1546.3,truck,yolo,,0.3710,104.4,0-200,orig,short_track
+train_B,400,1554.8,1541.8,1568.2,1563.2,car,owlv2,0.3426,,514.5,>400,orig,short_track
+train_B,456,1756.9,913.2,1764.9,920.2,car,owlv2,0.3103,,1376.2,>400,orig,short_track
+train_B,576,512.1,2038.5,525.9,2069.3,car,yolo,,0.4688,357.5,200-400,orig,short_track
+train_B,648,1536.4,1520.0,1620.7,1541.7,car,yolo,,0.3865,130.6,0-200,orig,short_track
+train_B,672,1473.2,1520.0,1552.0,1551.8,car,yolo,,0.4771,139.7,0-200,orig,short_track
+train_B,688,1536.1,1632.8,1561.2,1663.7,car,yolo,,0.4640,356.3,200-400,orig,short_track
+train_B,720,1036.5,1152.2,1078.8,1174.2,truck,owlv2,0.3087,,578.4,>400,orig,short_track
+train_B,744,3663.0,1746.5,3728.5,1791.5,truck,owlv2,0.3362,,373.5,200-400,orig,short_track

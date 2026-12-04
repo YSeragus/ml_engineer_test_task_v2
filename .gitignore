@@ -1,0 +1,21 @@
+.venv/
+.venv-linux/
+__pycache__/
+*.pyc
+data/videos/
+data/frames/
+runs/
+*.part
+# model weights pulled by ultralytics / HF (the shipped detector weights are added explicitly)
+/*.pt
+data/dataset/
+/.hf_cache/
+/weights/clip/
+/.venv-ls/
+/.labelstudio/
+.ultralytics/
+# internal working files, not part of the submission
+/docs/DECISIONS.md
+/docs/STATUS.md
+/CLAUDE.md
+/ml_engineer_test_task_v2*.pdf

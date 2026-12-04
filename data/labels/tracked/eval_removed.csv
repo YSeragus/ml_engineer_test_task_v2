@@ -1,0 +1,8 @@
+clip,frame_idx,x1,y1,x2,y2,label,source,score_owl,score_yolo,dist_m,band,status,reason
+eval,30,1024.4,1966.6,1077.7,2175.0,truck,yolo,,0.3883,117.4,0-200,orig,short_track
+eval,66,1272.4,1536.7,1525.5,1775.0,truck,yolo,,0.3852,96.7,0-200,orig,short_track
+eval,150,878.6,2072.0,1061.2,2454.5,car,owlv2,0.4569,,28.8,0-200,orig,short_track
+eval,150,348.2,3666.0,545.0,3834.0,car,owlv2,0.3253,,55.9,0-200,orig,short_track
+eval,276,1364.0,2325.5,1557.8,2493.0,car,owlv2,0.4165,,56.8,0-200,orig,short_track
+eval,306,1470.5,3086.5,1692.8,3261.5,car,owlv2,0.3787,,49.5,0-200,orig,short_track
+eval,690,223.0,3712.0,422.2,3836.0,car,owlv2,0.3139,,55.3,0-200,orig,short_track

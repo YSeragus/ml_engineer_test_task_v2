@@ -1,0 +1,29 @@
+# Experiment v2-p2: configs/yolo11-vehicle.yaml plus a thin P2 (stride 4) output for small vehicles.
+# Backbone and channels are the same as in v1; 462 671 parameters, 4.4 GFLOPs@640 (v1: 425 754, 3.1).
+nc: 1
+reg_max: 1
+
+backbone:
+  - [-1, 1, Conv, [16, 3, 2]]            # 0  P1/2
+  - [-1, 1, Conv, [32, 3, 2]]            # 1  P2/4
+  - [-1, 1, C3k2, [64, False, 0.25]]     # 2
+  - [-1, 1, Conv, [64, 3, 2]]            # 3  P3/8
+  - [-1, 1, C3k2, [128, False, 0.25]]    # 4
+  - [-1, 1, Conv, [96, 3, 2]]            # 5  P4/16
+  - [-1, 1, C3k2, [96, True]]            # 6
+  - [-1, 1, SPPF, [96, 5]]               # 7
+
+head:
+  - [-1, 1, nn.Upsample, [None, 2, "nearest"]]
+  - [[-1, 4], 1, Concat, [1]]
+  - [-1, 1, C3k2, [64, False]]           # 10 P3 top-down
+  - [-1, 1, nn.Upsample, [None, 2, "nearest"]]
+  - [[-1, 2], 1, Concat, [1]]
+  - [-1, 1, C3k2, [32, False]]           # 13 P2 out
+  - [-1, 1, Conv, [32, 3, 2]]
+  - [[-1, 10], 1, Concat, [1]]
+  - [-1, 1, C3k2, [64, False]]           # 16 P3 out
+  - [-1, 1, Conv, [64, 3, 2]]
+  - [[-1, 7], 1, Concat, [1]]
+  - [-1, 1, C3k2, [96, False]]           # 19 P4 out
+  - [[13, 16, 19], 1, Detect, [nc]]

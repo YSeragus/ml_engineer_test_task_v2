@@ -1,0 +1,7 @@
+{
+  "mode": "full1920",
+  "conf": 0.25,
+  "nms_iou": 0.5,
+  "match_iou": 0.5,
+  "chosen_on": "val part of the train clips, 2026-12-04, docs/logs/compare_inference.md (eval not used)"
+}

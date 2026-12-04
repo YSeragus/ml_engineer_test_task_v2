@@ -1,0 +1,86 @@
+  train_A 20/58  2.01 s/frame  boxes so far 2579
+  train_A 40/58  2.00 s/frame  boxes so far 4880
+  train_A 58/58  2.00 s/frame  boxes so far 6748
+train_A: 6748 boxes on 58 frames -> data/labels/raw/owlv2/train_A.csv
+  train_B 20/94  2.39 s/frame  boxes so far 1277
+  train_B 40/94  2.38 s/frame  boxes so far 2406
+  train_B 60/94  2.39 s/frame  boxes so far 3646
+  train_B 80/94  2.39 s/frame  boxes so far 5505
+  train_B 94/94  2.39 s/frame  boxes so far 6414
+train_B: 6414 boxes on 94 frames -> data/labels/raw/owlv2/train_B.csv
+  train_C 20/51  2.42 s/frame  boxes so far 885
+  train_C 40/51  2.42 s/frame  boxes so far 2426
+  train_C 51/51  2.46 s/frame  boxes so far 2891
+train_C: 2891 boxes on 51 frames -> data/labels/raw/owlv2/train_C.csv
+  train_D 20/74  2.49 s/frame  boxes so far 1858
+  train_D 40/74  2.50 s/frame  boxes so far 5750
+  train_D 60/74  2.50 s/frame  boxes so far 11125
+  train_D 74/74  2.50 s/frame  boxes so far 16476
+train_D: 16476 boxes on 74 frames -> data/labels/raw/owlv2/train_D.csv
+  eval 20/153  2.42 s/frame  boxes so far 120
+  eval 40/153  2.44 s/frame  boxes so far 310
+  eval 60/153  2.46 s/frame  boxes so far 462
+  eval 80/153  2.43 s/frame  boxes so far 537
+  eval 100/153  2.41 s/frame  boxes so far 650
+  eval 120/153  2.40 s/frame  boxes so far 781
+  eval 140/153  2.39 s/frame  boxes so far 866
+  eval 153/153  2.39 s/frame  boxes so far 963
+eval: 963 boxes on 153 frames -> data/labels/raw/owlv2/eval.csv
+  eval_far 20/191  2.74 s/frame  boxes so far 5667
+  eval_far 40/191  2.86 s/frame  boxes so far 11567
+  eval_far 60/191  2.85 s/frame  boxes so far 17917
+  eval_far 80/191  2.82 s/frame  boxes so far 25034
+  eval_far 100/191  2.81 s/frame  boxes so far 33587
+  eval_far 120/191  2.80 s/frame  boxes so far 43117
+  eval_far 140/191  2.83 s/frame  boxes so far 53772
+  eval_far 160/191  2.85 s/frame  boxes so far 64118
+  eval_far 180/191  2.87 s/frame  boxes so far 74739
+  eval_far 191/191  2.88 s/frame  boxes so far 80661
+eval_far: 80661 boxes on 191 frames -> data/labels/raw/owlv2/eval_far.csv
+  eval_far_oblique 20/57  1.99 s/frame  boxes so far 18097
+  eval_far_oblique 40/57  1.98 s/frame  boxes so far 37698
+  eval_far_oblique 57/57  1.97 s/frame  boxes so far 55589
+eval_far_oblique: 55589 boxes on 57 frames -> data/labels/raw/owlv2/eval_far_oblique.csv
+  train_A 20/58  0.59 s/frame  boxes so far 298
+  train_A 40/58  0.57 s/frame  boxes so far 588
+  train_A 58/58  0.57 s/frame  boxes so far 831
+train_A: 831 boxes on 58 frames -> data/labels/raw/yolo/train_A.csv
+  train_B 20/94  2.06 s/frame  boxes so far 206
+  train_B 40/94  2.06 s/frame  boxes so far 474
+  train_B 60/94  2.06 s/frame  boxes so far 671
+  train_B 80/94  2.06 s/frame  boxes so far 1121
+  train_B 94/94  2.06 s/frame  boxes so far 1304
+train_B: 1304 boxes on 94 frames -> data/labels/raw/yolo/train_B.csv
+  train_C 20/51  2.06 s/frame  boxes so far 742
+  train_C 40/51  2.06 s/frame  boxes so far 1777
+  train_C 51/51  2.06 s/frame  boxes so far 2021
+train_C: 2021 boxes on 51 frames -> data/labels/raw/yolo/train_C.csv
+  train_D 20/74  2.07 s/frame  boxes so far 372
+  train_D 40/74  2.07 s/frame  boxes so far 1123
+  train_D 60/74  2.08 s/frame  boxes so far 2115
+  train_D 74/74  2.09 s/frame  boxes so far 2877
+train_D: 2877 boxes on 74 frames -> data/labels/raw/yolo/train_D.csv
+  eval 20/153  2.10 s/frame  boxes so far 47
+  eval 40/153  2.10 s/frame  boxes so far 147
+  eval 60/153  2.10 s/frame  boxes so far 164
+  eval 80/153  2.10 s/frame  boxes so far 165
+  eval 100/153  2.10 s/frame  boxes so far 165
+  eval 120/153  2.10 s/frame  boxes so far 182
+  eval 140/153  2.10 s/frame  boxes so far 193
+  eval 153/153  2.10 s/frame  boxes so far 231
+eval: 231 boxes on 153 frames -> data/labels/raw/yolo/eval.csv
+  eval_far 20/191  2.13 s/frame  boxes so far 524
+  eval_far 40/191  2.13 s/frame  boxes so far 1131
+  eval_far 60/191  2.12 s/frame  boxes so far 1597
+  eval_far 80/191  2.12 s/frame  boxes so far 1896
+  eval_far 100/191  2.12 s/frame  boxes so far 2130
+  eval_far 120/191  2.12 s/frame  boxes so far 2326
+  eval_far 140/191  2.12 s/frame  boxes so far 2591
+  eval_far 160/191  2.12 s/frame  boxes so far 2756
+  eval_far 180/191  2.12 s/frame  boxes so far 2907
+  eval_far 191/191  2.12 s/frame  boxes so far 2990
+eval_far: 2990 boxes on 191 frames -> data/labels/raw/yolo/eval_far.csv
+  eval_far_oblique 20/57  0.55 s/frame  boxes so far 2171
+  eval_far_oblique 40/57  0.56 s/frame  boxes so far 4368
+  eval_far_oblique 57/57  0.56 s/frame  boxes so far 6068
+eval_far_oblique: 6068 boxes on 57 frames -> data/labels/raw/yolo/eval_far_oblique.csv

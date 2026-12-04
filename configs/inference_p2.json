@@ -1,0 +1,7 @@
+{
+  "mode": "full1920",
+  "conf": 0.26,
+  "nms_iou": 0.5,
+  "match_iou": 0.5,
+  "chosen_on": "val part of the train clips, docs/logs/compare_inference_v2_p2.md (set before v2_p2 was run on eval)"
+}
